@@ -44,6 +44,13 @@ An interactive two-page **Power BI** dashboard analyzing team tactical performan
 
 ---
 
+## 📂 Data Source
+* **Original Raw Dataset:** [FIFA World Cup 2026 Dataset (GitHub - mominullptr)](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset)
+* **Processed Datasets:** Cleaned, merged, and consolidated from multiple raw tables into `football_clean_data.csv` and `players_clean_data.csv` using Python (Pandas).
+
+
+---
+
 ## 📫 Connect with Me
 * **LinkedIn:** [Ebrahim Mowafy](https://linkedin.com/in/ebrahim-mowafy-66468029b)
 * **GitHub:** [ebrahimelmowafy25-py](https://github.com/ebrahimelmowafy25-py)
